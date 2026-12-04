@@ -56,7 +56,7 @@
 <p align="center">
   <a href="https://utshochowdhury.me" target="_blank">
     <kbd>
-      <img src="https://readme-typing-svg.herokuapp.com?font=Mono&size=17&duration=1&color=50C878&center=true&vCenter=true&repeat=false&width=200&height=30&lines=www.utshochowdhury.me" alt="www.utshochowdhury.me" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Mono&size=17&duration=1&color=50C878&center=true&vCenter=true&repeat=false&width=200&height=30&lines=www.utshochowdhury.me" alt="" />
     </kbd>
   </a>
 </p>
